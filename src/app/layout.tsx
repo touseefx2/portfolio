@@ -12,6 +12,7 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://touseef-amjad.vercel.app"),
   title: "Touseef Amjad — Senior React Native Developer",
   description:
     "Cross-platform mobile developer building production-ready apps with React Native, Expo, Flutter and Firebase. Based in Islamabad, Pakistan.",
